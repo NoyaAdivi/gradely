@@ -1,0 +1,75 @@
+/* =====================================================================
+   Gradely · "Graduation night" design
+   Periwinkle, gold and blush: a cap thrown in the air, grade bars that
+   grow, an average that lights up and a diploma with a ribbon.
+   ===================================================================== */
+:root{
+  --sk-paper:#ffffff; --sk-ink:#1f2350; --sk-line:#dfe3fb; --sk-soft:#eef1ff; --sk-accent:#3949ab; --sk-shadow:rgba(31,35,80,.1);
+  --sk-display:"David Libre","Frank Ruhl Libre",Georgia,serif; --sk-body:"Assistant",system-ui,sans-serif; --gr-mono:"Cousine",ui-monospace,monospace;
+  --gr-peri:#d4dbff; --gr-peri-d:#3949ab; --gr-gold:#ffe08a; --gr-gold-d:#a07400; --gr-blush:#ffd6e0; --gr-blush-d:#b23a63; --gr-mint:#cdeee0; --gr-ink:#1f2350;
+  --peach:#ffe6c7; --lilac:#dde2ff; --mint:#d6f0e4; --rose:#ffd6e0; --coral:#c0841a; --violet:#3949ab; --deep:#2b3690; --ink:#1f2350; --soft:#5f6390;
+  --card:rgba(255,255,255,.9); --shadow:0 16px 34px -18px rgba(31,35,80,.35);
+}
+html[data-theme="dark"]{
+  --sk-paper:#191c3d; --sk-ink:#eef0ff; --sk-line:#2d3166; --sk-soft:#22264e; --sk-accent:#aab5ff;
+  --gr-peri:#2c3478; --gr-peri-d:#b8c2ff; --gr-gold:#6a5420; --gr-gold-d:#ffd76a; --gr-blush:#4a2335; --gr-blush-d:#ffadc5; --gr-mint:#1c3d33; --gr-ink:#e6e9ff;
+}
+body{ background:radial-gradient(900px 600px at 100% 0,#dfe4ff 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#fff0c9 0,transparent 60%),#f6f7ff!important; font-family:var(--sk-body) }
+html[data-theme="dark"] body{ background:radial-gradient(900px 600px at 100% 0,#1d2358 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#2e2611 0,transparent 60%),#10122a!important }
+.bg .blob,.bg .spark{ display:none!important }
+h1,h2,h3,.brand span{ font-family:var(--sk-display)!important; font-weight:700!important }
+h1 .grad{ background:none!important; -webkit-text-fill-color:currentColor!important; color:var(--sk-ink)!important }
+.big,.num,#avg{ font-family:var(--gr-mono)!important; font-variant-numeric:tabular-nums }
+#rg stop:first-child{ stop-color:var(--gr-gold-d) } #rg stop:last-child{ stop-color:var(--gr-peri-d) }
+nav.top{ position:sticky; top:0; z-index:50; background:var(--sk-paper)!important; border-bottom:1.5px solid var(--sk-line); backdrop-filter:none!important }
+.sk-hero .hero-badge{ display:none!important }
+.sk-hero{ background:var(--sk-paper); border:2px solid var(--sk-line); border-radius:28px; padding:24px 18px!important; margin-top:18px; box-shadow:var(--shadow) }
+.gr-bar{ transform-box:fill-box; transform-origin:bottom; animation:gr-grow 6s cubic-bezier(.3,1.4,.5,1) infinite }
+.gr-bar.gb2{ animation-delay:.15s } .gr-bar.gb3{ animation-delay:.3s } .gr-bar.gb4{ animation-delay:.45s }
+@keyframes gr-grow{ 0%,5%{ transform:scaleY(.1) } 30%,85%{ transform:scaleY(1) } 100%{ transform:scaleY(.1) } }
+.gr-line{ animation:gr-line 6s ease infinite } @keyframes gr-line{ 0%,25%{ stroke-dashoffset:140 } 45%,85%{ stroke-dashoffset:0 } 100%{ stroke-dashoffset:140 } }
+.gr-cap{ animation:gr-cap 6s cubic-bezier(.4,0,.4,1) infinite; transform-origin:190px 60px }
+@keyframes gr-cap{ 0%,40%{ transform:translateY(0) rotate(0) } 55%{ transform:translateY(-46px) rotate(200deg) } 70%,100%{ transform:translateY(0) rotate(360deg) } }
+.gr-score{ transform-box:fill-box; transform-origin:center; animation:gr-pop 6s ease infinite } @keyframes gr-pop{ 0%,40%{ transform:scale(.5); opacity:0 } 48%{ transform:scale(1.12); opacity:1 } 54%,92%{ transform:scale(1); opacity:1 } 100%{ opacity:0 } }
+.gr-diploma{ animation:gr-dip 5s ease-in-out infinite } @keyframes gr-dip{ 50%{ transform:translateY(-6px) rotate(-1.5deg) } }
+.gr-stars path{ transform-box:fill-box; transform-origin:center; animation:gr-tw 2.4s ease-in-out infinite } .gr-stars path:nth-child(2){ animation-delay:.8s } .gr-stars path:nth-child(3){ animation-delay:1.6s }
+@keyframes gr-tw{ 50%{ transform:scale(.5); opacity:.4 } }
+/* cards: report-card paper with a ribbon edge */
+.card{ background:var(--card)!important; border:2px solid var(--sk-line)!important; border-radius:22px!important; box-shadow:var(--shadow)!important; border-top:6px solid var(--gr-peri)!important }
+.card:nth-of-type(3n+2){ border-top-color:var(--gr-gold)!important } .card:nth-of-type(3n+3){ border-top-color:var(--gr-blush)!important }
+.fx-tilt{ transform:none!important }
+.btn{ border-radius:14px!important } .btn:hover,.chip:hover,.card:hover{ transform:none!important }
+.btn:not(.ghost):not(.soft){ background:var(--gr-peri)!important; color:var(--gr-peri-d)!important; border:2px solid color-mix(in srgb,var(--gr-peri-d) 35%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--gr-peri-d) 30%,transparent)!important }
+.pills a{ border-radius:10px!important; background:var(--sk-paper)!important; border:1.5px solid var(--sk-line)!important; color:var(--sk-ink)!important }
+.pbar span::after{ background:none!important }
+
+/* ---------- fonts: soft and round (Varela Round for titles, Rubik for text) ---------- */
+:root{ --sk-display:"Varela Round","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif; --gr-mono:"Rubik",system-ui,sans-serif; --lk-mono:"Rubik",system-ui,sans-serif;
+  --font:"Rubik",system-ui,sans-serif; --font-display:"Varela Round","Rubik",sans-serif; --font-ui:"Rubik",system-ui,sans-serif; --font-body:"Rubik",system-ui,sans-serif }
+body,button,input,select,textarea{ font-family:"Rubik",system-ui,sans-serif }
+h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-scene text{ font-family:"Varela Round","Rubik",system-ui,sans-serif!important; font-weight:400!important; letter-spacing:0!important; font-style:normal!important }
+
+/* ---------- shared pieces of this design layer ---------- */
+.sk-scene{ position:relative; height:190px; margin:18px auto 4px; max-width:520px; pointer-events:none }
+.sk-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.sk-scene text{ font-family:var(--sk-display) }
+/* the top bar stays put: no hover jumps or sliding pieces in it */
+.sk-calm,.sk-calm *{ transition-property:background-color,color,border-color!important; transition-duration:.2s!important; animation:none!important }
+.sk-calm a:hover,.sk-calm button:hover{ transform:none!important }
+/* the settings menu */
+.sk-cfgw{ position:relative; display:inline-flex; flex:none }
+.sk-cfg{ display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 14px; border-radius:14px; border:1.5px solid var(--sk-line); background:var(--sk-paper); color:var(--sk-ink); font:600 .92rem var(--sk-body); cursor:pointer }
+.sk-cfg:hover{ background:var(--sk-soft) }
+.sk-cfg:focus-visible{ outline:3px solid var(--sk-accent); outline-offset:2px }
+@media (max-width:640px){ .sk-cfg-t{ display:none } .sk-cfg{ width:42px; padding:0; justify-content:center } }
+.sk-panel{ position:absolute; top:calc(100% + 8px); inset-inline-end:0; z-index:1000; min-width:220px; padding:8px; border-radius:18px; background:var(--sk-paper); border:1.5px solid var(--sk-line); box-shadow:0 22px 40px -18px rgba(40,30,60,.35) }
+.sk-panel[hidden]{ display:none }
+.sk-row{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 10px; border-radius:12px; color:var(--sk-ink); font:600 .92rem var(--sk-body) }
+.sk-row:hover{ background:var(--sk-soft) }
+.sk-row > :not(.sk-l){ flex:none; transform:none!important }
+.sk-bgfx{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden }
+.sk-bgfx i{ position:absolute; font-style:normal; font-size:24px; opacity:.2; animation:sk-drift 46s linear infinite }
+.sk-bgfx i:nth-child(1){ top:16%; animation-delay:-6s } .sk-bgfx i:nth-child(2){ top:48%; animation-duration:58s; animation-delay:-30s; font-size:18px } .sk-bgfx i:nth-child(3){ top:78%; animation-duration:52s; animation-delay:-18s } .sk-bgfx i:nth-child(4){ top:32%; animation-duration:64s; animation-delay:-44s; font-size:16px }
+@keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
+@media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
+html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
