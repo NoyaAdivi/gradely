@@ -1,5 +1,5 @@
 /* Service worker: makes the site an installable app that also opens offline. */
-const VERSION = 'gradely-v8';
+const VERSION = 'gradely-v9';
 const SHELL = ["index.html", "style.css", "theme.css", "theme.js", "app.js", "scan.js", "noya-kit.js", "logo.svg", "noya-app.js", "faq.js", "fx.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener('install', (e) => {
