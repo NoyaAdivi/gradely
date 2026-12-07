@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="English version"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> ערב סיום תואר: תכלת־סגלגל, זהב וורוד, כובע שעף לאוויר, עמודות ציונים שגדלות ותעודה עם סרט.<br>בסרגל העליון יש כפתורים פשוטים לשפה ולמצב כהה, והוא לא זז.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> ערב סיום תואר: תכלת־סגלגל, זהב וורוד, כובע שעף לאוויר, עמודות ציונים שגדלות ותעודה עם סרט.<br>התפריט נמצא באמצע הסרגל העליון ולא זז, ולידו כפתורים פשוטים לשפה ולמצב כהה.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/gradely/"><img src="https://img.shields.io/badge/לאתר_החי-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לאתר החי"></a>
