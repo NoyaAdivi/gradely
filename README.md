@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> graduation night: periwinkle, gold and blush, a cap thrown in the air, grade bars that grow and a diploma with a ribbon.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> graduation night: periwinkle, gold and blush, a cap thrown in the air, grade bars that grow and a diploma with a ribbon.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons. The draggable accessibility button wears the same soft pastels.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/gradely/"><img src="https://img.shields.io/badge/Open_live_site-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Open live site"></a>

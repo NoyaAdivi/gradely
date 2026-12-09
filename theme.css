@@ -92,3 +92,7 @@ html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
 .hero .pills{ display:none!important }
 .sk-has-nav,.sk-has-nav.scrolled,.sk-has-nav[class]{ padding-top:12px!important; padding-bottom:12px!important; margin-top:0!important; transition:background-color .2s ease,box-shadow .2s ease!important }
 @media (max-width:520px){ .sk-nav{ justify-content:space-around } .sk-nav a span{ display:none } .sk-nav a{ padding:7px 8px } }
+
+/* accessibility button: soft pastel in this site's own colors */
+.nk-tab{background:linear-gradient(135deg,#DCD6FF,#FFD2C8)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab{background:linear-gradient(135deg,#DCD6FF,#FFD2C8)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
