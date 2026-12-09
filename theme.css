@@ -104,3 +104,10 @@ html:not([data-theme="dark"]) button.na-q span.na-t span.na-tag{color:rgb(99,82,
 #bTabs .tab[aria-selected=true],#bTabs .tab.on,#demoBtn,.sem-body .btn.soft{background:#E7E3FF!important;color:#2B3690!important}
 html[data-theme="dark"] #bTabs .tab[aria-selected=true],html[data-theme="dark"] #bTabs .tab.on,html[data-theme="dark"] #demoBtn,html[data-theme="dark"] .sem-body .btn.soft{background:#2C2748!important;color:#D2CBFF!important}
 #scanBtn .go{background:#FFDCD2!important;color:#7A3324!important}#scanCam .go{background:#E4E0FF!important;color:#3E30A8!important}#scanPaste .go{background:#D3F1E3!important;color:#1E6646!important}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#4E45B8!important}
+.to-top,.na-top{background:#E8E4FF!important;color:#4E45B8!important;border-color:transparent!important}
+#bQuick .qchip.on,#bQuick .qchip[aria-pressed=true],#bQuick .qchip.active{background:#E8E4FF!important;color:#3E35A0!important}
+html[data-theme="dark"] #tResult{color:#A9E3C4!important}
+html:not([data-theme="dark"]) #tResult .ok,html:not([data-theme="dark"]) #tResult{color:#1F5A40!important}

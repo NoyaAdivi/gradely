@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/gradely?color=DAD5FF&labelColor=5548C8" alt="רישיון"></a>
-  <a href="https://github.com/NoyaAdivi/gradely/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/gradely?color=FFD5C9&labelColor=A8483A" alt="עדכון אחרון"></a>
-  <a href="https://github.com/NoyaAdivi/gradely"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/gradely?color=D9F3E7&labelColor=1F7350" alt="שפה עיקרית"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/gradely?color=E8E4FF&labelColor=4E45B8" alt="רישיון"></a>
+  <a href="https://github.com/NoyaAdivi/gradely/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/gradely?color=E8E4FF&labelColor=4E45B8" alt="עדכון אחרון"></a>
+  <a href="https://github.com/NoyaAdivi/gradely"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/gradely?color=E8E4FF&labelColor=4E45B8" alt="שפה עיקרית"></a>
 </p>
 
 <h3 align="center">לדעת איפה התואר שלך עומד, במבט אחד.</h3>
@@ -160,12 +160,12 @@ flowchart LR
   B -->|מתג כבוי| X([לא נספר])
   C --> D([÷ Σ נ״ז])
   D --> E([⭐ ממוצע משוקלל])
-  style A fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style B fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style C fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
+  style A fill:#E8E4FF,stroke:#6F66E0,color:#2C2668
+  style B fill:#FDE7EC,stroke:#D97A93,color:#2C2668
+  style C fill:#FFF2CC,stroke:#1F7350,color:#1F4D38
   style X fill:#FBD5E0,stroke:#A03A5C,color:#5C1F33
   style D fill:#FFF1C9,stroke:#B98A1E,color:#5C4410
-  style E fill:#DAD5FF,stroke:#5548C8,color:#2C2668
+  style E fill:#DAD5FF,stroke:#4E45B8,color:#2C2668
 ```
 
 | מה | נוסחה |
