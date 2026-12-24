@@ -89,8 +89,12 @@
   let progressCb = () => {};
   async function ocr(src) {
     await lib(LIBS.ocr);
-    const r = await window.Tesseract.recognize(src, "heb+eng", {
-      logger: (m) => m.status === "recognizing text" && progressCb(m.progress),
+    // errorHandler: without it a failed download would leave the scan loading forever
+    const r = await new Promise((ok, no) => {
+      window.Tesseract.recognize(src, "heb+eng", {
+        logger: (m) => m.status === "recognizing text" && progressCb(m.progress),
+        errorHandler: no,
+      }).then(ok, no);
     });
     return r.data.text;
   }
