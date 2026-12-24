@@ -189,6 +189,9 @@ function courseEl(c, ci) {
   row.querySelector(".gr").value = c.gr;
   row.querySelector(".gr").max = state.scale;
   row.querySelector(".inc").checked = c.inc;
+  const en = document.documentElement.lang === "en";
+  [[".name", "שם הקורס", "Course name"], [".cr", "נקודות זכות", "Credits"], [".gr", "ציון", "Grade"], [".inc", "לכלול בממוצע", "Include in average"], [".del", "מחיקת הקורס", "Delete course"]]
+    .forEach(([sel, he, eng]) => row.querySelector(sel).setAttribute("aria-label", en ? eng : he));
   return row;
 }
 
